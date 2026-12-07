@@ -9,6 +9,7 @@ Looking for **AI/ML Engineer, SDE and Python/Backend** roles and internships fro
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Jarvis**](https://github.com/venomkrithik-max/jarvis) | Private Mac assistant over your own notes: **local RAG with citations and claim-checking**, reminders, voice companion, plus a **GPT trained from scratch** | llama.cpp · ChromaDB · Gemini · Python |
 | **Veritas AI** *(major project)* | Detects AI-generated or manipulated **text, images, audio and video** | PyTorch · EfficientNet-B0 · FastAPI · React · MongoDB |
 | [**ToxicGuard**](https://github.com/venomkrithik-max/toxic-guard) | Live toxic-comment moderation with **word-level explanations**, a web dashboard and a **Chrome extension** | Hugging Face Transformers · Flask · JavaScript |
 | [**HelpDesk-AI**](https://github.com/venomkrithik-max/HelpDesk-AI) | Help-desk chatbot: LSTM encoder–decoder with **Bahdanau attention** | PyTorch · Streamlit |
@@ -18,7 +19,8 @@ Looking for **AI/ML Engineer, SDE and Python/Backend** roles and internships fro
 ### 🛠️ Tech
 
 **Languages:** Python · C · JavaScript / TypeScript  
-**ML / DL:** PyTorch · Hugging Face Transformers · scikit-learn · CNNs (EfficientNet) · GPT-2 · LSTM + attention · RAG  
+**ML / DL:** PyTorch · Hugging Face Transformers · scikit-learn · CNNs (EfficientNet) · GPT-2 · LSTM + attention  
+**LLM / RAG:** llama.cpp · ChromaDB · sentence embeddings · Gemini API · evals  
 **Backend & web:** FastAPI · Flask · MongoDB · React · Vite · Tailwind · Streamlit  
 **Tools:** Git · Linux / macOS · Jupyter
 
