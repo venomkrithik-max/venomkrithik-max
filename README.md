@@ -9,8 +9,8 @@ Looking for **AI/ML Engineer, SDE and Python/Backend** roles and internships fro
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Veritas AI**](https://github.com/venomkrithik-max/veritas-ai) | Detects AI-generated or manipulated **text, images, audio and video** — major project | PyTorch · EfficientNet-B0 · FastAPI · React · MongoDB |
-| [**ToxicGuard**](https://github.com/venomkrithik-max/toxic-guard) | Toxic-comment detection with a backend API, web dashboard and a **Chrome extension** | Python · scikit-learn · JavaScript |
+| **Veritas AI** *(major project)* | Detects AI-generated or manipulated **text, images, audio and video** | PyTorch · EfficientNet-B0 · FastAPI · React · MongoDB |
+| **ToxicGuard** | Toxic-comment detection with a backend API, web dashboard and a **Chrome extension** | Python · scikit-learn · JavaScript |
 | [**HelpDesk-AI**](https://github.com/venomkrithik-max/HelpDesk-AI) | Help-desk chatbot: LSTM encoder–decoder with **Bahdanau attention** | PyTorch · Streamlit |
 | [**CineMatch**](https://github.com/venomkrithik-max/CineMatch) | Movie recommender trained on **MovieLens 25M** with SVD matrix factorisation | Surprise · pandas · Streamlit |
 | [**Mental Health Risk Predictor**](https://github.com/venomkrithik-max/mental-health-predictor) | Predicts workplace mental-health risk with confidence and recommendations | scikit-learn · Streamlit |
