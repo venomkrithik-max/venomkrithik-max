@@ -10,7 +10,7 @@ Looking for **AI/ML Engineer, SDE and Python/Backend** roles and internships fro
 | Project | What it does | Stack |
 |---|---|---|
 | **Veritas AI** *(major project)* | Detects AI-generated or manipulated **text, images, audio and video** | PyTorch · EfficientNet-B0 · FastAPI · React · MongoDB |
-| **ToxicGuard** | Toxic-comment detection with a backend API, web dashboard and a **Chrome extension** | Python · scikit-learn · JavaScript |
+| [**ToxicGuard**](https://github.com/venomkrithik-max/toxic-guard) | Live toxic-comment moderation with **word-level explanations**, a web dashboard and a **Chrome extension** | Hugging Face Transformers · Flask · JavaScript |
 | [**HelpDesk-AI**](https://github.com/venomkrithik-max/HelpDesk-AI) | Help-desk chatbot: LSTM encoder–decoder with **Bahdanau attention** | PyTorch · Streamlit |
 | [**CineMatch**](https://github.com/venomkrithik-max/CineMatch) | Movie recommender trained on **MovieLens 25M** with SVD matrix factorisation | Surprise · pandas · Streamlit |
 | [**Mental Health Risk Predictor**](https://github.com/venomkrithik-max/mental-health-predictor) | Predicts workplace mental-health risk with confidence and recommendations | scikit-learn · Streamlit |
@@ -18,8 +18,8 @@ Looking for **AI/ML Engineer, SDE and Python/Backend** roles and internships fro
 ### 🛠️ Tech
 
 **Languages:** Python · C · JavaScript / TypeScript  
-**ML / DL:** PyTorch · scikit-learn · CNNs (EfficientNet) · GPT-2 · LSTM + attention · RAG  
-**Backend & web:** FastAPI · MongoDB · React · Vite · Tailwind · Streamlit  
+**ML / DL:** PyTorch · Hugging Face Transformers · scikit-learn · CNNs (EfficientNet) · GPT-2 · LSTM + attention · RAG  
+**Backend & web:** FastAPI · Flask · MongoDB · React · Vite · Tailwind · Streamlit  
 **Tools:** Git · Linux / macOS · Jupyter
 
 ### 📫 Reach me
